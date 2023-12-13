@@ -2,5 +2,5 @@
 * [Project Technical Specifications](https://pages.github.com/)
 * [Set Up Instructions](https://pages.github.com/)
 * [Extranet](https://pages.github.com/)
-* * [Archer](https://pages.github.com/)
-       - [Depository Audits](https://pages.github.com/)
+* [Archer](https://pages.github.com/)
+* [Depository Audits](https://pages.github.com/)
