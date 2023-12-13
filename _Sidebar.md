@@ -1,7 +1,7 @@
 <ul>
   <li>Top level page
     <ul>
-      <li>Sub-page</li>
+      <li><a href="">Sub-page</a></li>
       <li>Sub-page two</li>
     </ul>
 </li>
