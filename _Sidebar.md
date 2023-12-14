@@ -1,3 +1,4 @@
+*[Home](https://github.com/gmingozzi/PKMS/wiki)
 * [About](https://github.com/gmingozzi/PKMS/wiki/About)
     * [Project Technical Specifications](https://github.com/gmingozzi/PKMS/wiki/Project-Technical-Specifications)
     * [Set Up Instructions](https://github.com/gmingozzi/PKMS/wiki/Set-Up-Instructions)
