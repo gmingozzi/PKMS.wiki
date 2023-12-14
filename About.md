@@ -5,4 +5,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec neque risus, vulp
 
 
 ## Set Up Instructions
-`git clone`
+`git clone https://github.com/gmingozzi/PKMS.wiki.git`
