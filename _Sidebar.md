@@ -1,4 +1,4 @@
-* [About](https://github.com/gmingozzi/PKMS/wiki)
+* [About](https://github.com/gmingozzi/PKMS/wiki/About)
     * [Project Technical Specifications](https://pages.github.com/)
     * [Set Up Instructions](https://pages.github.com/)
 * [Extranet](https://pages.github.com/)
