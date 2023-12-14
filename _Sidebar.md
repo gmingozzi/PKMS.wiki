@@ -4,4 +4,4 @@
     * [Set Up Instructions](https://github.com/gmingozzi/PKMS/wiki/Set-Up-Instructions)
 * [Extranet](https://github.com/gmingozzi/PKMS/wiki/Extranet)
     * [Archer](https://github.com/gmingozzi/PKMS/wiki/Archer)
-    * [Depository Audits](https://pages.github.com/)
+    * [Depository Audits](https://github.com/gmingozzi/PKMS/wiki/Depository-Audits)
