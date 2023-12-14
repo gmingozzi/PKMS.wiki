@@ -2,7 +2,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec neque risus, vulp
 
 
 ## Project Technical Specifications
-
+![image](https://github.com/gmingozzi/PKMS/assets/127333924/93449a08-f288-4e29-8c15-45bbfccb34e5)
 
 ## Set Up Instructions
 To clone the repo run the following in your command line:\
