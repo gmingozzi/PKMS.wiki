@@ -5,5 +5,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec neque risus, vulp
 
 
 ## Set Up Instructions
-To clone the repo run the following in your command line:
+To clone the repo run the following in your command line:\
 `git clone https://github.com/gmingozzi/PKMS.git`
