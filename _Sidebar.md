@@ -1,5 +1,5 @@
 * [About](https://github.com/gmingozzi/PKMS/wiki/About)
-    * [Project Technical Specifications](https://pages.github.com/)
+    * [Project Technical Specifications](https://github.com/gmingozzi/PKMS/wiki/Project-Technical-Specifications)
     * [Set Up Instructions](https://pages.github.com/)
 * [Extranet](https://pages.github.com/)
     * [Archer](https://pages.github.com/)
