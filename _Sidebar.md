@@ -3,9 +3,6 @@
 * [About](https://github.com/gmingozzi/PKMS/wiki/About)
     * [Project Technical Specifications](https://github.com/gmingozzi/PKMS/wiki/About#project-technical-specifications)
     * [Set Up Instructions](https://github.com/gmingozzi/PKMS/wiki/About#Set-Up-Instructions)
-* [Extranet](https://github.com/gmingozzi/PKMS/wiki/Extranet)
-    * [Archer](https://github.com/gmingozzi/PKMS/wiki/Archer)
-    * [Depository Audits](https://github.com/gmingozzi/PKMS/wiki/Depository-Audits)
 
 ---
 
