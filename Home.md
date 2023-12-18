@@ -1,1 +1,1 @@
-Welcome to the PKMS wiki!
+Welcome to the PKMS ( Personal Knowledge Management ) wiki!
