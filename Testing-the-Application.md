@@ -1,1 +1,1 @@
-test
+Navigate to [name_of_application].Tests
