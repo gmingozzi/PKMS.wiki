@@ -11,7 +11,7 @@
 
 ### Walk Throughs
 * [Testing the Application](https://github.com/gmingozzi/PKMS/wiki/Testing-the-Application)
-* [Adding New Components](https://github.com/gmingozzi/PKMS/wiki/About)
+* [Adding New Components](https://github.com/gmingozzi/PKMS/wiki/Adding-New-Components)
 
 ---
 
