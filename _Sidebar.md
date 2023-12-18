@@ -18,3 +18,8 @@
 ### Links
 * [ocpf.us](https://ocpf.us/)
 * [m.ocpf.us](https://m.ocpf.us/)
+
+---
+
+### Legacy Links
+[Old Docs](https://ocpf.us/)
