@@ -14,7 +14,6 @@
 
 ### Links
 * <a href="https://ocpf.us/" target="_blank">ocpf.us</a>
-[ocpf.us](https://ocpf.us/){target="_blank"}
 * [m.ocpf.us](https://m.ocpf.us/){target="_blank"}
 
 ---
