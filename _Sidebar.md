@@ -19,4 +19,4 @@
 ---
 
 ### Legacy Links
-[Old Docs](https://ocpf.us/)
+[Old Docs]()
