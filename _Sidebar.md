@@ -13,8 +13,8 @@
 ---
 
 ### Links
-* <a href="https://ocpf.us/" target="_blank">ocpf.us</a>
-* [m.ocpf.us](https://m.ocpf.us/){target="_blank"}
+* [ocpf.us](https://ocpf.us/)
+* [m.ocpf.us](https://m.ocpf.us/)
 
 ---
 
