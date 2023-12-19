@@ -13,8 +13,8 @@
 ---
 
 ### Links
-* [ocpf.us](https://ocpf.us/)
-* [m.ocpf.us](https://m.ocpf.us/)
+* [ocpf.us](https://ocpf.us/){:target="_blank"}
+* [m.ocpf.us](https://m.ocpf.us/){:target="_blank"}
 
 ---
 
